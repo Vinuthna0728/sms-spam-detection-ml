@@ -1,3 +1,4 @@
+
 [build-system]
 requires = ["setuptools>=68", "wheel"]
 build-backend = "setuptools.build_meta"
@@ -6,12 +7,13 @@ build-backend = "setuptools.build_meta"
 name = "sms-spam-detection"
 version = "1.0.0"
 description = "SMS spam detection academic prototype"
-requires-python = ">=3.10"
+requires-python = ">=3.10,<3.13"
 dependencies = [
-  "streamlit==1.40.2",
-  "pandas==2.2.3",
-  "scikit-learn==1.5.2",
-  "matplotlib==3.9.2"
+    "streamlit==1.40.2",
+    "pandas==2.2.3",
+    "numpy",
+    "scikit-learn==1.5.2",
+    "matplotlib==3.9.2"
 ]
 
 [tool.pytest.ini_options]
