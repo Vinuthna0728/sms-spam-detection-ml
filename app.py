@@ -1,4 +1,4 @@
-
+from sms_spam.config import Settings
 from __future__ import annotations
 
 import logging
